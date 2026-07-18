@@ -1,0 +1,24 @@
+.wrapper {
+    display: flex;
+    padding: 15px 50px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-direction: column;
+
+    .headingWrapper {
+        min-height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+            width: 100px;
+            height: 100px;
+        }
+    }
+
+    .cardWrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+}

@@ -1,0 +1,39 @@
+.Primary, .Secondary {
+    padding: 14px 32px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-radius: 30px;
+    border: 2px solid #111111;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+
+
+.Primary {
+    background-color: #ffffff;
+    color: black;
+    border-color: #111111;
+  }
+  
+  .Primary:hover {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #111111;
+  }
+  
+  .Secondary {
+    background-color: black;
+    color: #ffffff;
+    border-color: #111111;
+  }
+  
+  .Secondary:hover {
+    background-color: #111111;
+    color: #ffffff;
+  }
+  

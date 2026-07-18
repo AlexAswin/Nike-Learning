@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Force 1 '07",
+    "category": "Men's Shoes",
+    "price": 8995,
+    "imgUrl": "MensShoes-1.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "The radiance lives on in the Air Force 1 '07, the b-ball original that puts a fresh spin on what you know best: crisp leather for durability, bold colour palettes for eye-catching style, and Nike Air cushioning for a comfortable ride.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Annora Vietnam Footwear Co., Ltd, nghi Son Economic Zone Dao Duy Tu Ward, xuan Lam Ward, nghi Son Township, 456400"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Nike Air Max 90",
+    "category": "Men's Shoes",
+    "price": 12995,
+    "imgUrl": "MensShoes-2.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "description": "Nothing as fly, nothing as comfortable, nothing as proven. The Air Max 90 stays true to its running roots with a waffle-inspired outsole and visible Air cushioning.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Pou Chen Vietnam Enterprise Ltd, Song Than Industrial Zone, Di An Ward, Binh Duong Province, 820000"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Nike Dunk Low Retro",
+    "category": "Men's Shoes",
+    "price": 9995,
+    "imgUrl": "MensShoes-3.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9"],
+    "description": "Originally built for the hardwood, the Dunk Low Retro now stands as a street-style staple. Its low-cut collar and padded tongue give it a comfortable, retro-court silhouette.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "China",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Sourcing (China) Ltd, Taicang Export Processing Zone, Jiangsu Province, 215400"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Nike Free Metcon 7",
+    "category": "Men's Training Shoes",
+    "price": 11295,
+    "imgUrl": "MensShoes-4.png",
+    "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "Built for versatile training, the Free Metcon 7 pairs a flexible outsole for natural ground feel with a stable heel to keep you locked in during lifts.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Annora Vietnam Footwear Co., Ltd, nghi Son Economic Zone Dao Duy Tu Ward, xuan Lam Ward, nghi Son Township, 456400"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Nike Vomero 18",
+    "category": "Men's Road Running Shoes",
+    "price": 14195,
+    "imgUrl": "MensShoes-5.png",
+    "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11", "UK 12"],
+    "description": "Maximum cushioning meets a smooth, responsive ride. The Vomero 18 uses a soft foam midsole to absorb impact on long runs, while a breathable mesh upper keeps your feet cool.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang Km 12, Kibin, Serang, Banten, 42185"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Nike Pegasus 41",
+    "category": "Men's Road Running Shoes",
+    "price": 13495,
+    "imgUrl": "MensShoes-6.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "description": "A do-it-all daily trainer, the Pegasus 41 delivers a springy, propulsive feel through every stride. Reinforced mesh in high-wear areas adds durability for your regular training runs.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Adis Dimension Footwear, Jl. Pahlawan, Tangerang, Banten, 15710"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Jordan Trunner LX",
+    "category": "Men's Shoes",
+    "price": 11895,
+    "imgUrl": "MensShoes-7.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "description": "A modern update to a training classic, the Trunner LX blends durable overlays with a supportive strap system for a secure, adaptive fit.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang Km 12, Kibin, Serang, Banten, 42185"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nike Zoom Fly 6",
+    "category": "Men's Road Running Shoes",
+    "price": 15995,
+    "imgUrl": "MensShoes-8.png",
+    "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "Built for race day, the Zoom Fly 6 combines a lightweight, propulsive foam with a full-length carbon fibre plate to help you power through your fastest miles.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Pou Chen Vietnam Enterprise Ltd, Song Than Industrial Zone, Di An Ward, Binh Duong Province, 820000"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Nike Offcourt",
+    "category": "Men's Slides",
+    "price": 2495,
+    "imgUrl": "MensShoes-9.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "These slides are designed to help you relax and recharge. Innovative dual-layered foam underfoot pairs with a plush strap to bring the comfort.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Annora Vietnam Footwear Co., Ltd, nghi Son Economic Zone Dao Duy Tu Ward, xuan Lam Ward, nghi Son Township, 456400"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Nike Structure 26",
+    "category": "Men's Road Running Shoes",
+    "price": 12495,
+    "imgUrl": "MensShoes-10.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "Built for overpronation support, the Structure 26 offers a stable ride with a supportive foam midsole that helps guide your stride mile after mile.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Adis Dimension Footwear, Jl. Pahlawan, Tangerang, Banten, 15710"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Nike Dri-FIT Legend Tee",
+    "category": "Men's Training Tees",
+    "price": 2295,
+    "imgUrl": "MensTees-11.png",
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "A go-to training tee with sweat-wicking Dri-FIT fabric that helps keep you dry and comfortable through your toughest workouts.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Cambodia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Cambodia Co., Ltd, Phnom Penh Special Economic Zone, Phnom Penh, 12000"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Nike Sportswear Club Shorts",
+    "category": "Men's Casual Shorts",
+    "price": 2995,
+    "imgUrl": "MensShorts-12.png",
+    "availableSizes": ["S", "M", "L", "XL"],
+    "description": "Made from soft cotton-blend fleece, these club shorts offer easy, everyday comfort with an elastic drawcord waist.",
+    "vendorDetails": {
+      "soldBy": "Ajio Retail Pvt Ltd",
+      "countryOfOrigin": "Bangladesh",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Nike Everyday Cushioned Crew Socks (3-Pack)",
+    "category": "Men's Socks",
+    "price": 1495,
+    "imgUrl": "MensSocks-13.png",
+    "availableSizes": ["UK 6-8", "UK 9-11", "UK 12-14"],
+    "description": "Cushioned crew socks with sweat-wicking yarns, designed to keep you comfortable whether you're training or off duty.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "China",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Nike Dri-FIT Challenger Running Shorts",
+    "category": "Men's Running Shorts",
+    "price": 3195,
+    "imgUrl": "MensShorts-14.png",
+    "availableSizes": ["S", "M", "L", "XL"],
+    "description": "Lightweight and brief-lined, these running shorts are built with sweat-wicking fabric to keep you cool on long-distance runs.",
+    "vendorDetails": {
+      "soldBy": "Myntra Designs Pvt Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Vietnam Ltd, Bien Hoa Industrial Zone, Dong Nai Province, 810000"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Nike Sportswear Club Cap",
+    "category": "Men's Accessories",
+    "price": 1895,
+    "imgUrl": "MensOthers-15.png",
+    "availableSizes": ["One Size"],
+    "description": "An adjustable cotton twill cap with an embroidered Swoosh, finished with breathable eyelets for warm-weather wear.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "China",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Nike Sportswear Club Fleece Hoodie",
+    "category": "Men's Hoodies",
+    "price": 4995,
+    "imgUrl": "MensOthers-16.png",
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "A classic pullover hoodie in soft fleece fabric, with a lined hood and kangaroo pocket for everyday comfort.",
+    "vendorDetails": {
+      "soldBy": "Ajio Retail Pvt Ltd",
+      "countryOfOrigin": "Bangladesh",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Nike Pro Dri-FIT Compression Tee",
+    "category": "Men's Training Tees",
+    "price": 2795,
+    "imgUrl": "MensTees-17.png",
+    "availableSizes": ["S", "M", "L", "XL"],
+    "description": "A snug, second-skin fit compression tee that helps wick sweat and provide muscle support during high-intensity training.",
+    "vendorDetails": {
+      "soldBy": "Myntra Designs Pvt Ltd",
+      "countryOfOrigin": "Sri Lanka",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "MAS Active (Nike Line), Katunayake Export Processing Zone, Katunayake, 11450"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Nike Multiplier Crew Socks (2-Pack)",
+    "category": "Men's Socks",
+    "price": 1295,
+    "imgUrl": "MensSocks-18.png",
+    "availableSizes": ["UK 6-8", "UK 9-11", "UK 12-14"],
+    "description": "Cushioned crew socks built for training, with a snug arch band that helps keep them in place during movement.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Bangladesh",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Nike Sportswear Woven Track Jacket",
+    "category": "Men's Jackets",
+    "price": 5995,
+    "imgUrl": "MensOthers-19.png",
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "A lightweight woven track jacket with a full-zip front and ribbed cuffs, layering easily for cool-weather workouts or everyday wear.",
+    "vendorDetails": {
+      "soldBy": "Ajio Retail Pvt Ltd",
+      "countryOfOrigin": "Cambodia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Cambodia Co., Ltd, Phnom Penh Special Economic Zone, Phnom Penh, 12000"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Nike Sportswear Belt Bag",
+    "category": "Men's Accessories",
+    "price": 2195,
+    "imgUrl": "MensOthers-20.png",
+    "availableSizes": ["One Size"],
+    "description": "A compact, adjustable belt bag with a zippered main compartment, ideal for carrying essentials on the go.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "China",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 40px;
+    border-top: 1px solid #e5e5e5;
+    flex-wrap: wrap;
+  }
+  
+  .copyright {
+    color: #767676;
+    font-size: 13px;
+    margin: 0;
+  }
+  
+  .links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .links a {
+    color: #767676;
+    font-size: 13px;
+    text-decoration: none;
+  }
+  
+  .links a:hover {
+    color: #111111;
+    text-decoration: underline;
+  }

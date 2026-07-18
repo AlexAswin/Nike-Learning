@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Free Metcon 7",
+    "category": "Men's Training Shoes",
+    "price": 11295,
+    "imgUrl": "TopTrends-1.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "description": "Built for versatile training, the Free Metcon 7 pairs a flexible outsole for natural ground feel with a stable heel to keep you locked in during lifts. Wide forefoot flex grooves let your foot move freely through every rep.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Annora Vietnam Footwear Co., Ltd, nghi Son Economic Zone Dao Duy Tu Ward, xuan Lam Ward, nghi Son Township, 456400"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Nike Vomero 18",
+    "category": "Men's Road Running Shoes",
+    "price": 14195,
+    "imgUrl": "TopTrends-2.png",
+    "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "Maximum cushioning meets a smooth, responsive ride. The Vomero 18 uses a soft foam midsole to absorb impact on long runs, while a breathable mesh upper keeps your feet cool mile after mile.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Pou Chen Vietnam Enterprise Ltd, Song Than Industrial Zone, Di An Ward, Binh Duong Province, 820000"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Jordan Trunner LX",
+    "category": "Nike Jordan Trunner LX Women's Shoes",
+    "price": 11895,
+    "imgUrl": "TopTrends-3.png",
+    "availableSizes": ["UK 4", "UK 5", "UK 6", "UK 7"],
+    "description": "A modern update to a training classic, the Trunner LX blends durable overlays with a supportive strap system for a secure, adaptive fit. Its low-profile sole keeps you grounded through quick lateral moves.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang Km 12, Kibin, Serang, Banten, 42185"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Nike Sportswear",
+    "category": "Women's T-shirt",
+    "price": 2195,
+    "imgUrl": "TopTrends-4.png",
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "description": "A soft, everyday tee made from lightweight cotton for all-day comfort. The relaxed fit and ribbed collar give it a clean, easy-to-style look on or off the court.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Bangladesh",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Sportswear Bangladesh Ltd, Adamjee EPZ, Siddhirganj, Narayanganj, 1431"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Nike Air Max 90",
+    "category": "Men's Shoes",
+    "price": 12995,
+    "imgUrl": "TopTrends-5.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "description": "The icon returns with its original waffle-inspired outsole and visible Air cushioning in the heel. Durable leather and mesh layering give it a rugged look that's stayed relevant for decades.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Annora Vietnam Footwear Co., Ltd, nghi Son Economic Zone Dao Duy Tu Ward, xuan Lam Ward, nghi Son Township, 456400"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Nike Pegasus 41",
+    "category": "Women's Road Running Shoes",
+    "price": 13495,
+    "imgUrl": "TopTrends-6.png",
+    "availableSizes": ["UK 4", "UK 5", "UK 6", "UK 7", "UK 8"],
+    "description": "A do-it-all daily trainer, the Pegasus 41 delivers a springy, propulsive feel through every stride. Reinforced mesh in high-wear areas adds durability for your regular training runs.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Indonesia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "PT Adis Dimension Footwear, Jl. Pahlawan, Tangerang, Banten, 15710"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Nike Dunk Low Retro",
+    "category": "Men's Shoes",
+    "price": 9995,
+    "imgUrl": "TopTrends-7.png",
+    "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9"],
+    "description": "Originally built for the hardwood, the Dunk Low Retro now stands as a street-style staple. Its low-cut collar and padded tongue give it a comfortable, retro-court silhouette.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "China",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Nike Sourcing (China) Ltd, Taicang Export Processing Zone, Jiangsu Province, 215400"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nike Sportswear Club Fleece",
+    "category": "Men's Hoodie",
+    "price": 5195,
+    "imgUrl": "TopTrends-8.png",
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "A soft, brushed-back fleece hoodie built for everyday comfort. A relaxed fit and ribbed cuffs make it an easy layer to throw on before or after a workout.",
+    "vendorDetails": {
+      "soldBy": "Nykaa Fashion Ltd",
+      "countryOfOrigin": "Cambodia",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Cambo Handsome Garment Co., Ltd, Kampong Speu Special Economic Zone, Kampong Speu Province, 07300"
+    }
+  }
+]

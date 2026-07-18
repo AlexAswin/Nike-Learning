@@ -1,0 +1,302 @@
+[
+    {
+      "id": 1,
+      "name": "Nike Air Zoom Pegasus 40",
+      "category": "Women's Road Running Shoes",
+      "price": 10995,
+      "imgUrl": "WomensShoes-1.png",
+      "availableSizes": ["UK 3", "UK 4", "UK 5", "UK 6", "UK 7", "UK 8"],
+      "description": "Responsive and breathable, the Pegasus 40 pairs a springy Zoom Air unit with soft foam for a smooth, energetic ride on every run.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Vietnam Ltd, Bien Hoa Industrial Zone, Dong Nai Province, 810000"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Nike Dri-FIT One Tee",
+      "category": "Women's Training Tees",
+      "price": 2495,
+      "imgUrl": "WomensTees-2.png",
+      "availableSizes": ["XS", "S", "M", "L", "XL"],
+      "description": "A lightweight training tee made with sweat-wicking Dri-FIT fabric to help you stay dry and comfortable through every workout.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Cambodia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Cambodia Co., Ltd, Phnom Penh Special Economic Zone, Phnom Penh, 12000"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Nike Sportswear Essential Fleece Shorts",
+      "category": "Women's Casual Shorts",
+      "price": 3195,
+      "imgUrl": "WomensShorts-3.png",
+      "availableSizes": ["XS", "S", "M", "L"],
+      "description": "Soft brushed-back fleece and an elastic waistband make these shorts an easy, comfortable choice for everyday wear.",
+      "vendorDetails": {
+        "soldBy": "Myntra Designs Pvt Ltd",
+        "countryOfOrigin": "Bangladesh",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Nike Everyday Plus Cushioned Crew Socks (3-Pack)",
+      "category": "Women's Socks",
+      "price": 1495,
+      "imgUrl": "WomensSocks-4.png",
+      "availableSizes": ["S (UK 3-5)", "M (UK 6-8)", "L (UK 9-11)"],
+      "description": "Cushioned underfoot with sweat-wicking yarns, these crew socks keep you comfortable whether you're training or off duty.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "China",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Nike Air Force 1 '07",
+      "category": "Women's Lifestyle Shoes",
+      "price": 8995,
+      "imgUrl": "WomensShoes-5.png",
+      "availableSizes": ["UK 3.5", "UK 4.5", "UK 5.5", "UK 6.5"],
+      "description": "The classic hoops-inspired silhouette gets a crisp leather upper and durable rubber sole, built to last from court to street.",
+      "vendorDetails": {
+        "soldBy": "Ajio Retail Pvt Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang KM 12, Serang, Banten, 42186"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Nike Yoga Luxe Medium-Support Bra",
+      "category": "Women's Sports Bras",
+      "price": 3995,
+      "imgUrl": "WomensOthers-6.png",
+      "availableSizes": ["XS", "S", "M", "L"],
+      "description": "A buttery-soft, medium-support bra designed to move with you through yoga, studio sessions, and low-impact training.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Sri Lanka",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "MAS Active (Nike Line), Katunayake Export Processing Zone, Katunayake, 11450"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Nike Pro 365 Full-Length Tights",
+      "category": "Women's Training Tights",
+      "price": 3695,
+      "imgUrl": "WomensOthers-7.png",
+      "availableSizes": ["XS", "S", "M", "L", "XL"],
+      "description": "A snug, second-skin fit and sweat-wicking fabric make these tights a reliable base layer for training days.",
+      "vendorDetails": {
+        "soldBy": "Myntra Designs Pvt Ltd",
+        "countryOfOrigin": "Cambodia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Cambodia Co., Ltd, Phnom Penh Special Economic Zone, Phnom Penh, 12000"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Nike React Infinity Run Flyknit 4",
+      "category": "Women's Road Running Shoes",
+      "price": 13495,
+      "imgUrl": "WomensShoes-8.png",
+      "availableSizes": ["UK 4", "UK 5", "UK 6", "UK 7", "UK 8"],
+      "description": "A wide platform and soft foam are engineered to help reduce injury while delivering a smooth, cushioned run.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Vietnam Ltd, Bien Hoa Industrial Zone, Dong Nai Province, 810000"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Nike Sportswear Club Fleece Crop Tee",
+      "category": "Women's Casual Tees",
+      "price": 2995,
+      "imgUrl": "WomensTees-9.png",
+      "availableSizes": ["XS", "S", "M", "L"],
+      "description": "A cropped, cotton-blend fleece tee with a relaxed feel, made for easy everyday layering.",
+      "vendorDetails": {
+        "soldBy": "Ajio Retail Pvt Ltd",
+        "countryOfOrigin": "Bangladesh",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Nike Bliss Dri-FIT High-Waisted Training Shorts",
+      "category": "Women's Training Shorts",
+      "price": 3595,
+      "imgUrl": "WomensShorts-10.png",
+      "availableSizes": ["XS", "S", "M", "L", "XL"],
+      "description": "High-waisted shorts with side pockets and sweat-wicking fabric, made to keep pace through circuits and studio classes.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "China",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Nike Everyday Lightweight No-Show Socks (6-Pack)",
+      "category": "Women's Socks",
+      "price": 1595,
+      "imgUrl": "WomensSocks-11.png",
+      "availableSizes": ["S (UK 3-5)", "M (UK 6-8)", "L (UK 9-11)"],
+      "description": "Breathable, low-profile socks designed to stay hidden below the shoe line during everyday workouts.",
+      "vendorDetails": {
+        "soldBy": "Myntra Designs Pvt Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "PT Adis Dimension Footwear, Jl. Pahlawan, Tangerang, Banten, 15710"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Nike Blazer Mid '77",
+      "category": "Women's Lifestyle Shoes",
+      "price": 7995,
+      "imgUrl": "WomensShoes-12.png",
+      "availableSizes": ["UK 4", "UK 5", "UK 6", "UK 7"],
+      "description": "A vintage hoops silhouette with a clean leather upper, offering timeless style with a retro basketball feel.",
+      "vendorDetails": {
+        "soldBy": "Ajio Retail Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Vietnam Ltd, Bien Hoa Industrial Zone, Dong Nai Province, 810000"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Nike Sportswear Essential Cap",
+      "category": "Women's Accessories",
+      "price": 1895,
+      "imgUrl": "WomensOthers-13.png",
+      "availableSizes": ["One Size"],
+      "description": "An adjustable cotton twill cap with an embroidered Swoosh, finished with breathable eyelets for warm days.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "China",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Nike Dri-FIT Swoosh Run Tank",
+      "category": "Women's Running Tops",
+      "price": 2795,
+      "imgUrl": "WomensTees-14.png",
+      "availableSizes": ["XS", "S", "M", "L", "XL"],
+      "description": "A lightweight tank with built-in shelf-bra support, designed to move freely on hot-weather runs.",
+      "vendorDetails": {
+        "soldBy": "Myntra Designs Pvt Ltd",
+        "countryOfOrigin": "Sri Lanka",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "MAS Active (Nike Line), Katunayake Export Processing Zone, Katunayake, 11450"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Nike Air Max 270",
+      "category": "Women's Lifestyle Shoes",
+      "price": 11495,
+      "imgUrl": "WomensShoes-15.png",
+      "availableSizes": ["UK 3", "UK 4", "UK 5", "UK 6", "UK 7", "UK 8"],
+      "description": "Featuring Nike's largest heel Air unit yet, the Air Max 270 delivers plush, all-day comfort with a bold look.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang KM 12, Serang, Banten, 42186"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Nike One Dri-FIT High-Waisted Biker Shorts",
+      "category": "Women's Training Shorts",
+      "price": 3395,
+      "imgUrl": "WomensShorts-16.png",
+      "availableSizes": ["XS", "S", "M", "L"],
+      "description": "A snug, high-waisted biker short in sweat-wicking fabric, built to hold its shape through high-intensity sessions.",
+      "vendorDetails": {
+        "soldBy": "Ajio Retail Pvt Ltd",
+        "countryOfOrigin": "Cambodia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Cambodia Co., Ltd, Phnom Penh Special Economic Zone, Phnom Penh, 12000"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Nike Sportswear Futura Backpack",
+      "category": "Women's Accessories",
+      "price": 4495,
+      "imgUrl": "WomensOthers-17.png",
+      "availableSizes": ["One Size"],
+      "description": "A durable everyday backpack with a padded laptop sleeve and multiple compartments for training essentials.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "China",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike China Sourcing Ltd, Pudong New District, Shanghai, 200120"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Nike Multiplier Crew Socks (2-Pack)",
+      "category": "Women's Socks",
+      "price": 1295,
+      "imgUrl": "WomensSocks-18.png",
+      "availableSizes": ["S (UK 3-5)", "M (UK 6-8)", "L (UK 9-11)"],
+      "description": "Cushioned crew socks built for training, with a snug arch band that helps keep them in place.",
+      "vendorDetails": {
+        "soldBy": "Myntra Designs Pvt Ltd",
+        "countryOfOrigin": "Bangladesh",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Bangladesh Liaison Office, Gulshan Avenue, Dhaka, 1212"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Nike Sportswear Oversized Tee",
+      "category": "Women's Casual Tees",
+      "price": 2995,
+      "imgUrl": "WomensTees-19.png",
+      "availableSizes": ["XS", "S", "M", "L", "XL"],
+      "description": "A relaxed, oversized tee in soft cotton jersey, made for a laid-back everyday fit.",
+      "vendorDetails": {
+        "soldBy": "Ajio Retail Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Nike Vietnam Ltd, Bien Hoa Industrial Zone, Dong Nai Province, 810000"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Nike Metcon 9",
+      "category": "Women's Training Shoes",
+      "price": 12995,
+      "imgUrl": "WomensShoes-20.png",
+      "availableSizes": ["UK 4", "UK 5", "UK 6", "UK 7"],
+      "description": "A stable, durable training shoe built to handle weightlifting, HIIT, and everything in between.",
+      "vendorDetails": {
+        "soldBy": "Nykaa Fashion Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "PT Nikomas Gemilang, Jl. Raya Serang KM 12, Serang, Banten, 42186"
+      }
+    }
+  ]

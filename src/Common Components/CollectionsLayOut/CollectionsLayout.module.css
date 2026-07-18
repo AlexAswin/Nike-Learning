@@ -1,0 +1,40 @@
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sideFilterContainer {
+    min-width: 20%;
+}
+
+.productsContainer {
+    min-width: 80%;
+}
+
+.cardWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px 20px;
+    padding: 60px 20px;
+}
+
+.loadingContent {
+    margin-left: 50px;
+}
+
+.emptyMessage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+    padding: 60px 20px;
+    text-align: center;
+    color: #6b6b6b;
+  }
+  
+  .emptyMessage p {
+    font-size: 20px;
+    margin: 0;
+  }

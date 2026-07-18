@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Unlimited Training Shorts",
+    "category": "Men's Training Shorts",
+    "price": 3895,
+    "imgUrl": "shorts-5.png",
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "Performance shorts designed for unrestricted movement.",
+    "vendorDetails": {
+      "soldBy": "Nike India Pvt Ltd",
+      "countryOfOrigin": "Vietnam",
+      "manufacturer": "Nike",
+      "manufacturerAddress": "Ho Chi Minh City, Vietnam"
+    }
+  },
+    {
+      "id": 2,
+      "name": "Nike Air Zoom Pegasus 41",
+      "category": "Men's Running Shoes",
+      "price": 12995,
+      "imgUrl": "shoe-2.png",
+      "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+      "description": "Lightweight running shoes with responsive cushioning.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Jakarta, Indonesia"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Nike Revolution 7",
+      "category": "Men's Running Shoes",
+      "price": 5995,
+      "imgUrl": "shoe-3.png",
+      "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9"],
+      "description": "Comfortable everyday running shoes.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Hanoi, Vietnam"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Nike Air Max Alpha Trainer",
+      "category": "Men's Training Shoes",
+      "price": 8995,
+      "imgUrl": "shoe-4.png",
+      "availableSizes": ["UK 7", "UK 8", "UK 9", "UK 10"],
+      "description": "Stable shoes designed for gym workouts.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "China",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Guangzhou, China"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Nike Court Vision Low",
+      "category": "Men's Casual Shoes",
+      "price": 7495,
+      "imgUrl": "shoe-5.png",
+      "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+      "description": "Classic basketball-inspired everyday sneakers.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "India",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Chennai, India"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Nike Dri-FIT Legend Tee",
+      "category": "Men's T-Shirt",
+      "price": 1995,
+      "imgUrl": "tshirt-1.png",
+      "availableSizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "Sweat-wicking training T-shirt.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "India",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Bengaluru, India"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Nike Sportswear Club Tee",
+      "category": "Men's T-Shirt",
+      "price": 2495,
+      "imgUrl": "tshirt-2.png",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "description": "Soft cotton everyday T-shirt.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Bangladesh",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Dhaka, Bangladesh"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Nike Pro Compression Tee",
+      "category": "Men's T-Shirt",
+      "price": 3295,
+      "imgUrl": "tshirt-3.png",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "description": "Compression fit for intense training.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Da Nang, Vietnam"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Nike Sportswear Essential Tee",
+      "category": "Men's T-Shirt",
+      "price": 1795,
+      "imgUrl": "tshirt-4.png",
+      "availableSizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "Everyday comfort with premium cotton.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "India",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Noida, India"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Nike Dri-FIT Rise Tee",
+      "category": "Men's T-Shirt",
+      "price": 2795,
+      "imgUrl": "tshirt-5.png",
+      "availableSizes": ["M", "L", "XL"],
+      "description": "Lightweight running T-shirt with breathable mesh.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Thailand",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Bangkok, Thailand"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Nike Pro Dri-FIT Shorts",
+      "category": "Men's Shorts",
+      "price": 2995,
+      "imgUrl": "shorts-1.png",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "description": "Lightweight training shorts.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Thailand",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Bangkok, Thailand"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Nike Challenger Shorts",
+      "category": "Men's Running Shorts",
+      "price": 3495,
+      "imgUrl": "shorts-2.png",
+      "availableSizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "Breathable running shorts with secure pockets.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Hanoi, Vietnam"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Nike Flex Woven Shorts",
+      "category": "Men's Shorts",
+      "price": 2795,
+      "imgUrl": "shorts-3.png",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "description": "Stretchable shorts for gym and training.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Indonesia",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Jakarta, Indonesia"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Nike Club Flow Shorts",
+      "category": "Men's Casual Shorts",
+      "price": 2595,
+      "imgUrl": "shorts-4.png",
+      "availableSizes": ["M", "L", "XL"],
+      "description": "Comfortable casual shorts for everyday wear.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "India",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Bengaluru, India"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Nike Free Metcon 7",
+      "category": "Men's Training Shoes",
+      "price": 11295,
+      "imgUrl": "shoe-1.png",
+      "availableSizes": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+      "description": "Versatile training shoes with a flexible sole and stable heel.",
+      "vendorDetails": {
+        "soldBy": "Nike India Pvt Ltd",
+        "countryOfOrigin": "Vietnam",
+        "manufacturer": "Nike",
+        "manufacturerAddress": "Ho Chi Minh City, Vietnam"
+      }
+    }
+  ]

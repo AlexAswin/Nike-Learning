@@ -1,0 +1,161 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 40px;
+    padding: 60px 40px;
+  }
+  
+  .imageContainer {
+    background: #f5f5f5;
+    border-radius: 4px;
+    height: 600px;
+    position: sticky;
+    top: 20px;
+  }
+  
+  .mainImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+  
+  .badge {
+    color: #e4572e;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .title {
+    font-size: 26px;
+    margin: 4px 0 0;
+  }
+  
+  .category {
+    color: #555;
+    margin: 4px 0 20px;
+  }
+  
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .taxes {
+    color: #767676;
+    font-size: 13px;
+    margin: 4px 0 24px;
+  }
+  
+  .sizeHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  
+  .sizeGuide {
+    font-weight: 400;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  
+  .sizeGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .sizeBtn {
+    padding: 14px;
+    border: 1px solid #d1d1d1;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .sizeBtn:disabled {
+    color: #d1d1d1;
+    cursor: not-allowed;
+    text-decoration: line-through;
+  }
+  
+  .sizeSelected {
+    border-color: #111111;
+    border-width: 2px;
+  }
+
+  .btnWrapper {
+    display: flex;
+    justify-content: space-between;
+  } 
+
+  .description {
+    margin-top: 24px;
+    padding-top: 24px;
+    color: #555555;
+    font-size: 15px;
+    line-height: 2.0;
+  }
+
+  .accordion {
+    margin-top: 40px;
+  }
+  
+  .accordionSection {
+    border-top: 1px solid #e5e5e5;
+  }
+  
+  .accordionSection:last-child {
+    border-bottom: 1px solid #e5e5e5;
+  }
+  
+  .accordionHeader {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 20px 0;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+  }
+  
+  .arrowDown,
+  .arrowUp {
+    font-size: 30px;
+    transition: transform 0.2s ease;
+  }
+  
+  .arrowUp {
+    transform: rotate(180deg);
+  }
+  
+  .accordionContent {
+    padding-bottom: 24px;
+  }
+  
+  .label {
+    color: #767676;
+    font-size: 13px;
+    margin: 16px 0 4px;
+  }
+  
+  .label:first-child {
+    margin-top: 0;
+  }
+  
+  .value {
+    color: #111111;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+  }
