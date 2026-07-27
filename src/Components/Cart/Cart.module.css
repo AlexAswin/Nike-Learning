@@ -1,0 +1,52 @@
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 0px;
+    position: relative;
+
+    .leftContainer {
+        min-width: 55%;
+
+        .itemsWrapper {
+            img {
+                width: 200px;
+            }
+
+            .nameContainer {
+                width: calc(100% - 200px);
+                padding: 0px 20px;
+            }
+        }
+
+        .itemsWrapper {
+            min-height: 100px;
+        }
+    }
+
+    .rightContainer {
+        min-width: 40%;
+        position: sticky;
+        top: 80px;
+        align-self: flex-start;
+        height: fit-content;
+
+        .summaryBox {
+            padding: 1.5rem;
+          }
+          
+          .proceedBtn {
+            width: 50%;
+            padding: 0.9rem;
+            background: #111;
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 1rem;
+          }
+          
+          .proceedBtn:hover {
+            background: #000;
+          }
+    }
+}

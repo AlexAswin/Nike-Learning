@@ -7,7 +7,7 @@ export default function NavBar() {
       <nav className="navbar navbar-expand-lg">
         <div className="container">
           <a className="navbar-brand" href="/">
-            <img src= {BrandLogo} alt="" className = {styles.brandLogo} />
+            <img src={BrandLogo} alt="" className={styles.brandLogo} />
           </a>
           <button
             className="navbar-toggler"
@@ -23,7 +23,11 @@ export default function NavBar() {
           <div className="collapse navbar-collapse" id="navbarSupportedContent">
             <ul className="navbar-nav me-auto mb-2 mb-lg-0">
               <li className="nav-item">
-                <a className="nav-link active" aria-current="page" href="/menCollections">
+                <a
+                  className="nav-link active"
+                  aria-current="page"
+                  href="/menCollections"
+                >
                   Men
                 </a>
               </li>
@@ -40,12 +44,14 @@ export default function NavBar() {
             </ul>
             <form role="search">
               <input
-                className= {styles.searchBar}
+                className={styles.searchBar}
                 type="search"
                 placeholder="Search"
                 aria-label="Search"
               />
-              <button><i className="bi bi-bag"></i></button>
+              <a href='/cart'>
+                <i className="bi bi-bag"></i>
+              </a>
             </form>
           </div>
         </div>

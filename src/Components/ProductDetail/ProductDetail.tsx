@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { useParams } from "react-router-dom";
 import styles from "./ProductDetail.module.css";
 import Button from "../../Common Components/Button/Button";
@@ -8,6 +8,7 @@ import FreshDrops from "../../json/FreshDrops.json";
 import MenCollections from "../../json/MenCollections.json";
 import ClassicRemastered from "../../json/ClassicRemastered.json";
 import WomenCollections from "../../json/WomenCollections.json";
+import { CartContext } from "../../Context/CartContext";
 
 const collections: Record<string, any[]> = {
   FreshDrops,
@@ -42,6 +43,9 @@ export default function ProductPage() {
 
   const [openSection, setOpenSection] = useState<string | null>(null);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
+  const { addToCart } = useContext(CartContext);
+
+
 
   function toggleSection(section: string) {
     setOpenSection((prev) => (prev === section ? null : section));
@@ -50,6 +54,7 @@ export default function ProductPage() {
   if (!product) {
     return <p>Product not found</p>;
   }
+
 
   return (
     <div className={`${styles.wrapper} container`}>
@@ -93,7 +98,7 @@ export default function ProductPage() {
         </div>
 
         <div className={styles.btnWrapper}>
-          <Button BtnType="Primary">Add to Bag</Button>
+          <Button BtnType="Primary"  onClick={() => addToCart(product, selectedSize)}>Add to Bag</Button>
           <Button BtnType="Secondary">Favourite ♡</Button>
         </div>
 
