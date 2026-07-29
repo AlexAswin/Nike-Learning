@@ -1,0 +1,22 @@
+.wrapper {
+    border: 1px solid #edeaea;
+    border-radius: 25px;
+    padding: 5px;
+    width: fit-content;
+
+    input {
+        max-width: 30px;
+        max-height: 25px;
+        border: none;
+        text-align: center;
+    }
+
+    button {
+        border: none;
+        background-color: transparent;
+
+        i {
+            font-size: 20px;
+        }
+    }
+}

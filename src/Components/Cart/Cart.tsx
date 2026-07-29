@@ -1,18 +1,40 @@
 import { useState, useEffect } from "react";
 import styles from "./Cart.module.css";
 import { getImage } from "../../Service/GetImage";
+import QuantityControl from "../QuantityControl/QuantityControl";
 
 function Cart() {
   const [cart, setCart] = useState([]);
-  const bagTotal = cart.reduce((sum, item) => sum + item.price, 0);
+  const [quantity, setQuantity] = useState(1);
+  const [index, setIndex] = useState(null);
+
+
+  const bagTotal = cart.reduce((sum, item) => sum + (item.updatedprice? item.updatedprice : item.price), 0);
   const subTotal = bagTotal;
   const youPay = subTotal;
 
   useEffect(() => {
     const stored = JSON.parse(localStorage.getItem("cartItems")) || [];
     setCart(stored);
-    console.log(cart);
   }, []);
+  
+  const updateCost = (newQuantity) => {
+    console.log(newQuantity)
+    setQuantity(newQuantity);
+  };
+  
+  useEffect(() => {
+    if (index === null) return;
+    setCart(prev =>
+      prev.map((item, i) =>
+        i === index ? { ...item, updatedprice: item.price * quantity } : item
+      )
+    );
+  }, [quantity, index]);
+  
+  const update = (i) => {
+    setIndex(i);
+  };
 
   return (
     <>
@@ -35,17 +57,17 @@ function Cart() {
                     <h2>
                       <strong>{item.name}</strong>
                     </h2>
-                    <h5>₹ {item.price}</h5>
+                    <h5>₹ {item.updatedprice? item.updatedprice : item.price}</h5>
                   </div>
 
                   <p>{item.category}</p>
                   <p>Size: {item.selectedSize}</p>
+                  <QuantityControl onQuantityChange={updateCost} initialQuantity = {item.quantity} onClick={() => update(index)}/>
                 </div>
               </div>
             ))}
           </div>
 
-          {/* calculate this above the return, or inline like below */}
 
           <div className={styles.rightContainer}>
             <h2>Summary</h2>

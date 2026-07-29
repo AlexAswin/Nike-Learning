@@ -8,6 +8,7 @@
         min-width: 55%;
 
         .itemsWrapper {
+            border-bottom: 1px solid #edeaea;
             img {
                 width: 200px;
             }
