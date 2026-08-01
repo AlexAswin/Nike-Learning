@@ -5,35 +5,30 @@ import QuantityControl from "../QuantityControl/QuantityControl";
 
 function Cart() {
   const [cart, setCart] = useState([]);
-  const [quantity, setQuantity] = useState(1);
-  const [index, setIndex] = useState(null);
-
-
-  const bagTotal = cart.reduce((sum, item) => sum + (item.updatedprice? item.updatedprice : item.price), 0);
-  const subTotal = bagTotal;
-  const youPay = subTotal;
+  console.log('hi')
 
   useEffect(() => {
+    console.log('hello')
     const stored = JSON.parse(localStorage.getItem("cartItems")) || [];
     setCart(stored);
   }, []);
-  
-  const updateCost = (newQuantity) => {
-    console.log(newQuantity)
-    setQuantity(newQuantity);
-  };
-  
+
   useEffect(() => {
-    if (index === null) return;
+    if (cart.length > 0) {
+      localStorage.setItem("cartItems", JSON.stringify(cart));
+    }
+  }, [cart]);
+
+  const bagTotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  const subTotal = bagTotal;
+  const youPay = subTotal;
+
+  const handleQuantityChange = (itemIndex, newQuantity) => {
     setCart(prev =>
       prev.map((item, i) =>
-        i === index ? { ...item, updatedprice: item.price * quantity } : item
+        i === itemIndex ? { ...item, quantity: newQuantity } : item
       )
     );
-  }, [quantity, index]);
-  
-  const update = (i) => {
-    setIndex(i);
   };
 
   return (
@@ -41,60 +36,45 @@ function Cart() {
       {cart.length > 0 ? (
         <div className={`container ${styles.wrapper}`}>
           <div className={styles.leftContainer}>
-            {cart.map((item, index) => (
+            {cart.map((item, i) => (
               <div
                 className={styles.itemsWrapper}
-                key={index}
-                style={{
-                  display: "flex",
-                  marginBottom: "1rem",
-                  paddingBottom: "1rem",
-                }}
+                key={`${item.cartId}-${item.selectedSize}`}
+                style={{ display: "flex", marginBottom: "1rem", paddingBottom: "1rem" }}
               >
                 <img src={getImage(item.imgUrl)} alt={item.name} width="100" />
                 <div className={styles.nameContainer}>
                   <div className="d-flex justify-content-between align-items-center">
-                    <h2>
-                      <strong>{item.name}</strong>
-                    </h2>
-                    <h5>₹ {item.updatedprice? item.updatedprice : item.price}</h5>
+                    <h2><strong>{item.name}</strong></h2>
+                    <h5>₹ {item.price * item.quantity}</h5>
                   </div>
-
                   <p>{item.category}</p>
                   <p>Size: {item.selectedSize}</p>
-                  <QuantityControl onQuantityChange={updateCost} initialQuantity = {item.quantity} onClick={() => update(index)}/>
+                  <QuantityControl
+                    initialQuantity={item.quantity}
+                    onQuantityChange={(newQty) => handleQuantityChange(i, newQty)}
+                  />
                 </div>
               </div>
             ))}
           </div>
 
-
           <div className={styles.rightContainer}>
             <h2>Summary</h2>
-
             <div className={styles.summaryBox}>
               <div className="d-flex justify-content-between align-items-center mb-3">
-                <span>Bag Total</span>
-                <span>₹ {bagTotal}</span>
+                <span>Bag Total</span><span>₹ {bagTotal}</span>
               </div>
-
               <div className="d-flex justify-content-between align-items-center mb-3">
-                <span>Sub Total</span>
-                <span>₹ {subTotal}</span>
+                <span>Sub Total</span><span>₹ {subTotal}</span>
               </div>
-
               <div className="d-flex justify-content-between align-items-center mb-3">
-                <span>Shipping Charges</span>
-                <span className="text-success">Free</span>
+                <span>Shipping Charges</span><span className="text-success">Free</span>
               </div>
-
               <hr />
-
               <div className="d-flex justify-content-between align-items-center mb-4">
-                <strong>You Pay</strong>
-                <strong>₹ {youPay}</strong>
+                <strong>You Pay</strong><strong>₹ {youPay}</strong>
               </div>
-
               <button className={styles.proceedBtn}>Proceed to Buy</button>
             </div>
           </div>

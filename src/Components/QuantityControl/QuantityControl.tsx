@@ -1,11 +1,18 @@
 import { useState } from "react";
 import styles from "./QuantityControl.module.css";
 
-export default function QuantityControl({onQuantityChange, initialQuantity, onClick}) {
+interface qualityControl {
+  onQuantityChange: any,
+  initialQuantity: number,
+  onClick? : () => void
+
+}
+
+export default function QuantityControl({onQuantityChange, initialQuantity, onClick} : qualityControl) {
     const [quantity, setQuantity] = useState(initialQuantity);
 
     const increaseQuantity = () => {
-      const newQty = quantity + 1;
+      const newQty = Math.min(quantity + 1, 5);
       setQuantity(newQty);
       onQuantityChange(newQty); 
     };
